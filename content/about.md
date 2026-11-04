@@ -5,6 +5,8 @@ template = "index.html"
 The goal of the FLAME lab is to design principled abstractions across the programming systems stack
 (languages, compilers, architectures) to enable the efficient design and use of specialized hardware.
 
+> We are [looking for a postdoc](https://forms.gle/EaSVaUptcaoeVSEJ9). If you are interested, please fill out the form!
+
 > If you are interested in joining the lab, please review the [specific instructions][prospective] before contacting us.
 
 ## Directions
