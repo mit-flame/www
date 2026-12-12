@@ -17,6 +17,11 @@
   role: PhD
   img: "cguo.png"
 
+- name: Julien de Castelnau
+  role: PhD
+  link: https://people.csail.mit.edu/decastel/
+  img: "jdc.jpg"
+
 - name: Liam Hanrahan
   role: Undergrad
   link: https://outercloud.dev
